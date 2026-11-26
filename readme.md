@@ -1,65 +1,50 @@
-<h1 align="center">Gabriel Amadigi Alecrim</h1>
+<h1 align="center">Oi, eu sou o Gabriel 👋</h1>
 
 <p align="center">
-  👨‍💻 Desenvolvedor em evolução • 🤖 Estudante de Eng. Mecatrônica • 🚀 Curioso por natureza
+  Dev • Estudante de Engenharia Mecatrônica • Curitiba, PR
 </p>
 
 ---
 
-## 👋 Sobre mim
+### 🤖 Sobre mim
 
-Sou o Gabriel, tenho 20 anos e estudo Engenharia Mecatrônica.  
-Curto transformar ideias em projetos reais — especialmente quando misturam software, hardware e criatividade.
+Estudo Engenharia Mecatrônica e trabalho como desenvolvedor.
 
-Gosto de criar soluções simples, úteis e que realmente funcionem — seja no código ou nos circuitos.
+O que mais me diverte é quando o código sai da tela e faz alguma coisa se mexer: um motor de passo, uma válvula, uma fita de LED. Por isso quase todo projeto meu tem um ESP32 em algum lugar.
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZG1sczEweGdjbjh4cXo0dHlyZjIzZXZ1N3U5NTYwbnAzaTEyc2F2aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/olYmdffiX2C9OQAGtZ/giphy.gif" alt="bd-1" width="250" />
-
----
-
-## 💻 Tecnologias que uso
-
-<div style="display: flex; gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" height="30" alt="Figma"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++"/>
-          
-</div>
-
-- **Front-end**: HTML, CSS, JavaScript, React  
-- **Back-end**: Python, FastAPI  
-- **Hardware**: ESP32, MicroPython, C++  
-- **Extras**: Git, Figma
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZG1sczEweGdjbjh4cXo0dHlyZjIzZXZ1N3U5NTYwbnAzaTEyc2F2aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/olYmdffiX2C9OQAGtZ/giphy.gif" alt="bd-1" width="220" />
 
 ---
 
-## 🧠 Projetos em destaque
+### 🛠️ Alguns projetos
 
-- 🍺 [Interface ChoppControl](https://github.com/Gabalecrim/Interface_ChoppControl.git): 
-Interface gráfica para controle de uma envasadora de chope, com visualização em tempo real e comandos via serial.
+- [**RoboCartesiano**](https://github.com/Gabalecrim/RoboCartesiano): robô XYZ com ESP32 e posição em malha fechada pelo encoder
+- [**ChoppControl**](https://github.com/Gabalecrim/ChoppControl_Embarcado): firmware e [painel web](https://github.com/Gabalecrim/ChoppControlWeb) de uma envasadora de chope
+- [**BolaBarra**](https://github.com/Gabalecrim/BolaBarraControlSystem): o clássico bola-barra, equilibrado com PID
 
-- 🔎 [Leads Filter](https://github.com/Gabalecrim/leads-filter-web) (Em Andamento...)
-Plataforma web para análise e filtragem de leads, com upload de planilhas e classificação automática de empresas.
-
-- ⚙️ [PLC OS](https://github.com/Gabalecrim/PLC_OS) (Em Andamento...)
-Sistema modular para automação industrial, com comunicação entre CLPs, dispositivos de campo e interface web.
+🔧 Agora estou fuçando no **PLC_OS**, uma espécie de CLP no ESP32 com editor visual de lógica.
 
 ---
 
-## 📬 Contato
+### 💻 Stack
 
-- Email: contato@gabrielalecrim.com.br  
-- LinkedIn: [/in/gabrielalecrim/](https://www.linkedin.com/in/gabrielalecrim/)
-- Instagram: [@gabriel_amadigi](https://www.instagram.com/gabriel_amadigi/)
-- Blog [blog.gabrielalecrim](https://blog.gabrielalecrim.com.br)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="36" alt="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="36" alt="Arduino / ESP32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux"/>
+</p>
 
 ---
 
-<p align="center">
-  Obrigado por passar aqui! Sempre aberto a novas ideias e colaborações 👊
+### 📬 Onde me achar
+
+<p>
+  <a href="https://blog.gabrielalecrim.com.br">Blog</a> •
+  <a href="https://www.linkedin.com/in/gabrielalecrim/">LinkedIn</a> •
+  <a href="mailto:contato@gabrielalecrim.com.br">contato@gabrielalecrim.com.br</a>
 </p>
